@@ -1,0 +1,12 @@
+sqlalchemy==2.0.36
+snowflake-sqlalchemy==1.6.1
+fastapi==0.109.0
+mangum==0.19.0
+boto3==1.35.96
+python-dotenv==1.0.1
+uvicorn==0.34.0
+snapshot-restore-py
+structlog>=24.0.0
+python-json-logger>=2.0.0
+watchtower>=3.0.0
+orjson==3.10.18
